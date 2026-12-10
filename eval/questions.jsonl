@@ -1,0 +1,120 @@
+{"question": "Does Aranya General International Travel cover adventure sports injuries?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q001"}
+{"question": "How early must I tell Godavari General about a claim under Senior Citizen Health?", "answerable": true, "gold_clause": "P26-11.1", "gold_value": 48, "id": "q002"}
+{"question": "If I renew Everest Mutual Family Floater Health late, how many days do I have?", "answerable": true, "gold_clause": "P17-9.1", "gold_value": 30, "id": "q003"}
+{"question": "What is the no-claim bonus percentage in Himgiri Insurance's Individual Health Plus policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q004"}
+{"question": "When does Cauvery Assurance's Family Floater Health policy start paying for a hernia operation?", "answerable": true, "gold_clause": "P09-3.1", "gold_value": 12, "id": "q005"}
+{"question": "How much hospital room rent per day does Aranya General Family Floater Health pay?", "answerable": true, "gold_clause": "P01-5.1", "gold_value": 1, "id": "q006"}
+{"question": "If I renew Aranya General Senior Citizen Health late, how many days do I have?", "answerable": true, "gold_clause": "P02-9.1", "gold_value": 15, "id": "q007"}
+{"question": "How long before pre-existing conditions are covered under the Senior Citizen Health plan from Aranya General?", "answerable": true, "gold_clause": "P02-2.1", "gold_value": 36, "id": "q008"}
+{"question": "Does Cauvery Assurance International Travel cover OPD consultations, and up to what amount?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q009"}
+{"question": "How long before pre-existing conditions are covered under the Individual Health Plus plan from Godavari General?", "answerable": true, "gold_clause": "P27-2.1", "gold_value": 36, "id": "q010"}
+{"question": "How much does Everest Mutual Individual Health Plus pay for an ambulance?", "answerable": true, "gold_clause": "P19-7.1", "gold_value": 3000, "id": "q011"}
+{"question": "How long can I return a new Everest Mutual Senior Citizen Health policy if I don't like it?", "answerable": true, "gold_clause": "P18-10.1", "gold_value": 30, "id": "q012"}
+{"question": "If I renew Godavari General Senior Citizen Health late, how many days do I have?", "answerable": true, "gold_clause": "P26-9.1", "gold_value": 15, "id": "q013"}
+{"question": "Does Godavari General Individual Health Plus cover adventure sports injuries?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q014"}
+{"question": "When does Cauvery Assurance's Senior Citizen Health policy start paying for a hernia operation?", "answerable": true, "gold_clause": "P10-3.1", "gold_value": 12, "id": "q015"}
+{"question": "Is there a cooling-off period for illnesses in the first days of the Everest Mutual Family Floater Health policy, and how long is it?", "answerable": true, "gold_clause": "P17-4.1", "gold_value": 30, "id": "q016"}
+{"question": "Does the Kaveri Assurance Individual Health Plus policy have a co-pay, and how much?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q017"}
+{"question": "How much does Aranya General International Travel pay if I lose my passport abroad?", "answerable": true, "gold_clause": "P04-4.1", "gold_value": 25000, "id": "q018"}
+{"question": "How many months must pass before knee replacement is covered by Aranya General Family Floater Health?", "answerable": true, "gold_clause": "P01-3.1", "gold_value": 24, "id": "q019"}
+{"question": "What is the PED waiting period in Cauvery Assurance's Family Floater Health policy?", "answerable": true, "gold_clause": "P09-2.1", "gold_value": 24, "id": "q020"}
+{"question": "How much does Dhruva Health Individual Health Plus pay for an ambulance?", "answerable": true, "gold_clause": "P15-7.1", "gold_value": 5000, "id": "q021"}
+{"question": "What is the no-claim bonus percentage in Aranya General's Individual Health Plus policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q022"}
+{"question": "How much hospital room rent per day does Godavari General Individual Health Plus pay?", "answerable": true, "gold_clause": "P27-5.1", "gold_value": 1, "id": "q023"}
+{"question": "What is the maximum refund for a cancelled trip with Everest Mutual International Travel?", "answerable": true, "gold_clause": "P20-3.1", "gold_value": 100000, "id": "q024"}
+{"question": "What is the maximum payout for cataract surgery per eye under Falcon Shield Senior Citizen Health?", "answerable": true, "gold_clause": "P22-8.1", "gold_value": 40000, "id": "q025"}
+{"question": "Does the Kaveri Assurance Senior Citizen Health policy have a co-pay, and how much?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q026"}
+{"question": "When does Himgiri Insurance's Individual Health Plus policy start paying for a hernia operation?", "answerable": true, "gold_clause": "P31-3.1", "gold_value": 12, "id": "q027"}
+{"question": "How early must I tell Aranya General about a claim under Individual Health Plus?", "answerable": true, "gold_clause": "P03-11.1", "gold_value": 48, "id": "q028"}
+{"question": "How long can I return a new Cauvery Assurance Individual Health Plus policy if I don't like it?", "answerable": true, "gold_clause": "P11-10.1", "gold_value": 15, "id": "q029"}
+{"question": "If I renew Aranya General Family Floater Health late, how many days do I have?", "answerable": true, "gold_clause": "P01-9.1", "gold_value": 15, "id": "q030"}
+{"question": "What deductible applies to overseas medical claims under Bluepeak Insurance International Travel?", "answerable": true, "gold_clause": "P08-5.1", "gold_value": 50, "id": "q031"}
+{"question": "What is the no-claim bonus percentage in Dhruva Health's Family Floater Health policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q032"}
+{"question": "What is the maximum payout for cataract surgery per eye under Godavari General Family Floater Health?", "answerable": true, "gold_clause": "P25-8.1", "gold_value": 25000, "id": "q033"}
+{"question": "What is the maximum payout for cataract surgery per eye under Falcon Shield Individual Health Plus?", "answerable": true, "gold_clause": "P23-8.1", "gold_value": 25000, "id": "q034"}
+{"question": "How much does Godavari General Individual Health Plus pay for an ambulance?", "answerable": true, "gold_clause": "P27-7.1", "gold_value": 5000, "id": "q035"}
+{"question": "How early must I tell Bluepeak Insurance about a claim under Senior Citizen Health?", "answerable": true, "gold_clause": "P06-11.1", "gold_value": 48, "id": "q036"}
+{"question": "Does the Dhruva Health Senior Citizen Health policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P14-6.1", "gold_value": 20, "id": "q037"}
+{"question": "How much hospital room rent per day does Bluepeak Insurance Senior Citizen Health pay?", "answerable": true, "gold_clause": "P06-5.1", "gold_value": 1, "id": "q038"}
+{"question": "What percentage of each claim do I pay myself under Aravali General International Travel?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q039"}
+{"question": "How early must I tell Himgiri Insurance about a claim under Individual Health Plus?", "answerable": true, "gold_clause": "P31-11.1", "gold_value": 48, "id": "q040"}
+{"question": "What is the daily room charge cap in Aranya General's Senior Citizen Health plan?", "answerable": true, "gold_clause": "P02-5.1", "gold_value": 1, "id": "q041"}
+{"question": "How early must I tell Aranya General about a claim under Senior Citizen Health?", "answerable": true, "gold_clause": "P02-11.1", "gold_value": 48, "id": "q042"}
+{"question": "What is the premium for a 35-year-old under Cauvery Assurance Family Floater Health?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q043"}
+{"question": "If I renew Dhruva Health Individual Health Plus late, how many days do I have?", "answerable": true, "gold_clause": "P15-9.1", "gold_value": 15, "id": "q044"}
+{"question": "What is the maximum payout for cataract surgery per eye under Himgiri Insurance Individual Health Plus?", "answerable": true, "gold_clause": "P31-8.1", "gold_value": 40000, "id": "q045"}
+{"question": "After how many hours of bag delay does Cauvery Assurance International Travel pay for essentials?", "answerable": true, "gold_clause": "P12-2.1", "gold_value": 6, "id": "q046"}
+{"question": "When I switch insurers, do my served waiting periods carry over?", "answerable": true, "gold_clause": "C04-1.1", "gold_value": null, "id": "q047"}
+{"question": "What is the PED waiting period in Aravali General's Individual Health Plus policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q048"}
+{"question": "Does Godavari General Family Floater Health cover adventure sports injuries?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q049"}
+{"question": "Does the Aranya General Individual Health Plus policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P03-6.1", "gold_value": 20, "id": "q050"}
+{"question": "If I renew Cauvery Assurance Senior Citizen Health late, how many days do I have?", "answerable": true, "gold_clause": "P10-9.1", "gold_value": 30, "id": "q051"}
+{"question": "What is the maximum payout for cataract surgery per eye under Everest Mutual Individual Health Plus?", "answerable": true, "gold_clause": "P19-8.1", "gold_value": 25000, "id": "q052"}
+{"question": "What is the premium for a 35-year-old under Himgiri Insurance International Travel?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q053"}
+{"question": "How many months must pass before knee replacement is covered by Everest Mutual Individual Health Plus?", "answerable": true, "gold_clause": "P19-3.1", "gold_value": 12, "id": "q054"}
+{"question": "After how many years of continuous cover can an insurer no longer contest a claim for non-disclosure?", "answerable": true, "gold_clause": "C02-1.1", "gold_value": null, "id": "q055"}
+{"question": "How much does Cauvery Assurance Individual Health Plus pay for an ambulance?", "answerable": true, "gold_clause": "P11-7.1", "gold_value": 2000, "id": "q056"}
+{"question": "How long can I return a new Bluepeak Insurance Family Floater Health policy if I don't like it?", "answerable": true, "gold_clause": "P05-10.1", "gold_value": 30, "id": "q057"}
+{"question": "How much does Aranya General Individual Health Plus pay for an ambulance?", "answerable": true, "gold_clause": "P03-7.1", "gold_value": 2000, "id": "q058"}
+{"question": "What is the no-claim bonus percentage in Himgiri Insurance's International Travel policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q059"}
+{"question": "What is the PED waiting period in Cauvery Assurance's Senior Citizen Health policy?", "answerable": true, "gold_clause": "P10-2.1", "gold_value": 36, "id": "q060"}
+{"question": "How long before pre-existing conditions are covered under the Family Floater Health plan from Dhruva Health?", "answerable": true, "gold_clause": "P13-2.1", "gold_value": 36, "id": "q061"}
+{"question": "What is the PED waiting period in Aravali General's Senior Citizen Health policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q062"}
+{"question": "What is the minimum stay that counts as hospitalisation?", "answerable": true, "gold_clause": "C07-1.1", "gold_value": null, "id": "q063"}
+{"question": "Does Bluepeak Insurance International Travel cover OPD consultations, and up to what amount?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q064"}
+{"question": "What percentage of each claim do I pay myself under Godavari General Senior Citizen Health?", "answerable": true, "gold_clause": "P26-6.1", "gold_value": 20, "id": "q065"}
+{"question": "Does Aranya General Senior Citizen Health cover adventure sports injuries?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q066"}
+{"question": "Does the Dhruva Health Individual Health Plus policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P15-6.1", "gold_value": 20, "id": "q067"}
+{"question": "What is the PED waiting period in Himgiri Insurance's Family Floater Health policy?", "answerable": true, "gold_clause": "P29-2.1", "gold_value": 36, "id": "q068"}
+{"question": "Does Everest Mutual International Travel cover OPD consultations, and up to what amount?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q069"}
+{"question": "What is the premium for a 35-year-old under Godavari General Senior Citizen Health?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q070"}
+{"question": "How much does Dhruva Health Family Floater Health pay for an ambulance?", "answerable": true, "gold_clause": "P13-7.1", "gold_value": 5000, "id": "q071"}
+{"question": "For an emailed policy, when does the free look period start?", "answerable": true, "gold_clause": "C06-1.1", "gold_value": null, "id": "q072"}
+{"question": "How early must I tell Falcon Shield about a claim under Family Floater Health?", "answerable": true, "gold_clause": "P21-11.1", "gold_value": 48, "id": "q073"}
+{"question": "If I renew Himgiri Insurance Individual Health Plus late, how many days do I have?", "answerable": true, "gold_clause": "P31-9.1", "gold_value": 30, "id": "q074"}
+{"question": "How long can I return a new Falcon Shield Senior Citizen Health policy if I don't like it?", "answerable": true, "gold_clause": "P22-10.1", "gold_value": 15, "id": "q075"}
+{"question": "What is the premium for a 35-year-old under Bluepeak Insurance Family Floater Health?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q076"}
+{"question": "Does the Dhruva Health Family Floater Health policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P13-6.1", "gold_value": 0, "id": "q077"}
+{"question": "How much hospital room rent per day does Everest Mutual Individual Health Plus pay?", "answerable": true, "gold_clause": "P19-5.1", "gold_value": 2, "id": "q078"}
+{"question": "What deductible applies to overseas medical claims under Falcon Shield International Travel?", "answerable": true, "gold_clause": "P24-5.1", "gold_value": 100, "id": "q079"}
+{"question": "How early must I tell Cauvery Assurance about a claim under Individual Health Plus?", "answerable": true, "gold_clause": "P11-11.1", "gold_value": 48, "id": "q080"}
+{"question": "What is the PED waiting period in Bluepeak Insurance's Individual Health Plus policy?", "answerable": true, "gold_clause": "P07-2.1", "gold_value": 24, "id": "q081"}
+{"question": "Does Bluepeak Insurance Individual Health Plus cover OPD consultations, and up to what amount?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q082"}
+{"question": "Does the Kaveri Assurance Family Floater Health policy have a co-pay, and how much?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q083"}
+{"question": "How much does Falcon Shield Senior Citizen Health pay for an ambulance?", "answerable": true, "gold_clause": "P22-7.1", "gold_value": 3000, "id": "q084"}
+{"question": "What percentage of each claim do I pay myself under Kaveri Assurance International Travel?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q085"}
+{"question": "How many days does an insurer have to resolve a grievance?", "answerable": true, "gold_clause": "C05-1.1", "gold_value": null, "id": "q086"}
+{"question": "How many months must pass before knee replacement is covered by Everest Mutual Senior Citizen Health?", "answerable": true, "gold_clause": "P18-3.1", "gold_value": 12, "id": "q087"}
+{"question": "How long before pre-existing conditions are covered under the Individual Health Plus plan from Himgiri Insurance?", "answerable": true, "gold_clause": "P31-2.1", "gold_value": 36, "id": "q088"}
+{"question": "How much hospital room rent per day does Dhruva Health Senior Citizen Health pay?", "answerable": true, "gold_clause": "P14-5.1", "gold_value": 2, "id": "q089"}
+{"question": "How early must I tell Dhruva Health about a claim under Family Floater Health?", "answerable": true, "gold_clause": "P13-11.1", "gold_value": 72, "id": "q090"}
+{"question": "What is the maximum refund for a cancelled trip with Falcon Shield International Travel?", "answerable": true, "gold_clause": "P24-3.1", "gold_value": 100000, "id": "q091"}
+{"question": "How quickly must an insurer respond to a cashless authorisation request?", "answerable": true, "gold_clause": "C03-1.1", "gold_value": null, "id": "q092"}
+{"question": "How long can I return a new Godavari General Individual Health Plus policy if I don't like it?", "answerable": true, "gold_clause": "P27-10.1", "gold_value": 30, "id": "q093"}
+{"question": "What is the daily room charge cap in Bluepeak Insurance's Individual Health Plus plan?", "answerable": true, "gold_clause": "P07-5.1", "gold_value": 2, "id": "q094"}
+{"question": "If I renew Everest Mutual Senior Citizen Health late, how many days do I have?", "answerable": true, "gold_clause": "P18-9.1", "gold_value": 15, "id": "q095"}
+{"question": "How early must I tell Everest Mutual about a claim under Family Floater Health?", "answerable": true, "gold_clause": "P17-11.1", "gold_value": 48, "id": "q096"}
+{"question": "When does Dhruva Health's Individual Health Plus policy start paying for a hernia operation?", "answerable": true, "gold_clause": "P15-3.1", "gold_value": 12, "id": "q097"}
+{"question": "What is the PED waiting period in Godavari General's Senior Citizen Health policy?", "answerable": true, "gold_clause": "P26-2.1", "gold_value": 36, "id": "q098"}
+{"question": "If I renew Everest Mutual Individual Health Plus late, how many days do I have?", "answerable": true, "gold_clause": "P19-9.1", "gold_value": 15, "id": "q099"}
+{"question": "If I renew Godavari General Individual Health Plus late, how many days do I have?", "answerable": true, "gold_clause": "P27-9.1", "gold_value": 30, "id": "q100"}
+{"question": "What is the PED waiting period in Aravali General's Individual Health Plus policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q101"}
+{"question": "What is the premium for a 35-year-old under Godavari General Senior Citizen Health?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q102"}
+{"question": "How long can I return a new Bluepeak Insurance Senior Citizen Health policy if I don't like it?", "answerable": true, "gold_clause": "P06-10.1", "gold_value": 15, "id": "q103"}
+{"question": "How early must I tell Himgiri Insurance about a claim under International Travel?", "answerable": true, "gold_clause": "P32-7.1", "gold_value": 30, "id": "q104"}
+{"question": "How long can I return a new Aranya General Individual Health Plus policy if I don't like it?", "answerable": true, "gold_clause": "P03-10.1", "gold_value": 30, "id": "q105"}
+{"question": "What percentage of each claim do I pay myself under Bluecrest Insurance International Travel?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q106"}
+{"question": "How much does Cauvery Assurance International Travel pay if I lose my passport abroad?", "answerable": true, "gold_clause": "P12-4.1", "gold_value": 25000, "id": "q107"}
+{"question": "What is the maximum payout for cataract surgery per eye under Dhruva Health Senior Citizen Health?", "answerable": true, "gold_clause": "P14-8.1", "gold_value": 40000, "id": "q108"}
+{"question": "Does Everest Mutual International Travel cover OPD consultations, and up to what amount?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q109"}
+{"question": "How much does Godavari General Family Floater Health pay for an ambulance?", "answerable": true, "gold_clause": "P25-7.1", "gold_value": 5000, "id": "q110"}
+{"question": "How long before pre-existing conditions are covered under the Senior Citizen Health plan from Kaveri Assurance?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q111"}
+{"question": "Within how many days must an insurer settle a health claim after the last document?", "answerable": true, "gold_clause": "C01-1.1", "gold_value": null, "id": "q112"}
+{"question": "Is there a cooling-off period for illnesses in the first days of the Himgiri Insurance Family Floater Health policy, and how long is it?", "answerable": true, "gold_clause": "P29-4.1", "gold_value": 60, "id": "q113"}
+{"question": "Does the Falcon Shield Family Floater Health policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P21-6.1", "gold_value": 0, "id": "q114"}
+{"question": "What is the no-claim bonus percentage in Bluepeak Insurance's Family Floater Health policy?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q115"}
+{"question": "Does Everest Mutual International Travel cover adventure sports injuries?", "answerable": false, "gold_clause": null, "gold_value": null, "id": "q116"}
+{"question": "Does the Falcon Shield Individual Health Plus policy have a co-pay, and how much?", "answerable": true, "gold_clause": "P23-6.1", "gold_value": 10, "id": "q117"}
+{"question": "What is the maximum refund for a cancelled trip with Aranya General International Travel?", "answerable": true, "gold_clause": "P04-3.1", "gold_value": 100000, "id": "q118"}
+{"question": "When does Falcon Shield's Individual Health Plus policy start paying for a hernia operation?", "answerable": true, "gold_clause": "P23-3.1", "gold_value": 24, "id": "q119"}
+{"question": "Above what amount must claim payouts go to a KYC-verified account?", "answerable": true, "gold_clause": "C08-1.1", "gold_value": null, "id": "q120"}
